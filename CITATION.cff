@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "agentsim: Simulation of agent blast radius, time to attribute, and bounded-autonomy pass rate"
+authors:
+  - family-names: Dashrath
+    given-names: Swapnali
+    orcid: "https://orcid.org/0009-0006-0366-1578"
+version: 1.0.0
+date-released: 2026-12-01
+repository-code: "https://github.com/SwapnaliDashrath/agentsim"
+license: MIT
